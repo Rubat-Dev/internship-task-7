@@ -19,6 +19,8 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
       rel="stylesheet"
     />
+    <!-- tailwind css -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>CoreTech Deshboard</title>
   </head>
   <body>
@@ -70,7 +72,7 @@
         <!-- Topbar -->
         <div class="topbar flex items-center justify-between mb-1">
           <div class="search-bar flex items-center">
-            <i class="fas fa-search"></i>
+            <i class="fas fa-search" style="margin-right: 10px;"></i>
             <input type="text" placeholder="search..." />
           </div>
           <div class="user-menu flex items-center">
@@ -193,22 +195,14 @@
           </div>
         </div>
         <!-- Table Section -->
-        <div class="table-section">
-          <div class="table-header flex items-center justify-between">
-            <h2 class="chart-title">Recent Transactions</h2>
-            <div
-              class="search-bar flex center items-center"
-              style="width: 300px"
-            >
-              <i class="fas fa-search"></i>
-              <input
-                type="text"
-                id="user-search"
-                placeholder="Search users..."
-              />
-            </div>
+        <div class="table-header flex items-center justify-between flex-wrap">
+          <h2 class="chart-title">Recent Transactions</h2>
+          <div class="search-bar flex center items-center">
+            <i class="fas fa-search" style="margin-right: 10px;"></i>
+            <input type="text" id="user-search" placeholder="Search users..."/>
           </div>
-
+        </div>
+        <div class="table-section">
           <table class="user-table" id="user-table">
             <thead>
               <tr>
